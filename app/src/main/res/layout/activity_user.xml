@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#FFF0F5">
+
+    <!-- En-tête Admin -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:gravity="center"
+        android:background="#FFFFFF"
+        android:elevation="4dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="👥"
+            android:textSize="48sp"
+            android:paddingBottom="8dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Liste des utilisateurs"
+            android:textSize="30sp"
+            android:textStyle="bold"
+            android:textColor="#FF69B4"
+            android:letterSpacing="0.05"
+            android:gravity="center"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Gestion des comptes clients"
+            android:textSize="14sp"
+            android:textColor="#999999"
+            android:paddingTop="4dp"/>
+
+    </LinearLayout>
+
+    <!-- Barre de recherche et filtres -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="16dp"
+        android:gravity="center_vertical">
+
+        <EditText
+            android:id="@+id/searchUsers"
+            android:layout_width="0dp"
+            android:layout_height="50dp"
+            android:layout_weight="1"
+            android:hint="🔍 Rechercher un utilisateur..."
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:background="#FFFFFF"
+            android:elevation="2dp"
+            android:textSize="14sp"
+            android:inputType="text"/>
+
+        <Button
+            android:id="@+id/btnAddUser"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:text="+"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#FF69B4"
+            android:layout_marginStart="12dp"
+            android:elevation="4dp"/>
+
+    </LinearLayout>
+
+    <!-- Statistiques rapides -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:paddingHorizontal="16dp"
+        android:paddingBottom="16dp"
+        android:gravity="center">
+
+        <TextView
+            android:id="@+id/totalUsersCount"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Total: 0"
+            android:textSize="14sp"
+            android:textColor="#666666"
+            android:padding="8dp"
+            android:background="#FFFFFF"
+            android:elevation="1dp"
+            android:layout_marginEnd="8dp"/>
+
+        <TextView
+            android:id="@+id/activeUsersCount"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="✅ Actifs: 0"
+            android:textSize="14sp"
+            android:textColor="#4CAF50"
+            android:padding="8dp"
+            android:background="#FFFFFF"
+            android:elevation="1dp"/>
+
+    </LinearLayout>
+
+    <!-- RecyclerView des utilisateurs -->
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:padding="16dp"
+        android:paddingTop="8dp">
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/usersRecyclerView"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:clipToPadding="false"
+            android:paddingBottom="16dp"/>
+
+        <!-- État vide -->
+        <LinearLayout
+            android:id="@+id/emptyStateLayout"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:visibility="gone">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="👤"
+                android:textSize="80sp"
+                android:alpha="0.3"
+                android:paddingBottom="16dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Aucun utilisateur"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="#999999"
+                android:paddingBottom="8dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Les utilisateurs apparaîtront ici"
+                android:textSize="14sp"
+                android:textColor="#CCCCCC"/>
+
+        </LinearLayout>
+
+    </FrameLayout>
+
+</LinearLayout>

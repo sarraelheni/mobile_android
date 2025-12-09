@@ -1,0 +1,126 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/pink_gradient">
+
+    <!-- En-tête -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:gravity="center"
+        android:background="#FFFFFF"
+        android:elevation="4dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="🛍️"
+            android:textSize="48sp"
+            android:paddingBottom="8dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Gérer les produits"
+            android:textSize="32sp"
+            android:textStyle="bold"
+            android:textColor="#FF69B4"
+            android:letterSpacing="0.05"
+            android:shadowColor="#FF94C2"
+            android:shadowDx="0"
+            android:shadowDy="2"
+            android:shadowRadius="8"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Administration des produits"
+            android:textSize="14sp"
+            android:textColor="#999999"
+            android:paddingTop="4dp"/>
+
+    </LinearLayout>
+
+    <!-- Conteneur principal -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:padding="32dp"
+        android:gravity="center">
+
+        <!-- Bouton Ajouter -->
+        <Button
+            android:id="@+id/btnAddProduct"
+            android:layout_width="300dp"
+            android:layout_height="70dp"
+            android:text="➕  Ajouter un produit"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#FF69B4"
+            android:elevation="8dp"
+            android:letterSpacing="0.03"
+            android:layout_marginBottom="24dp"/>
+
+        <!-- Bouton Modifier -->
+        <Button
+            android:id="@+id/btnEditProduct"
+            android:layout_width="300dp"
+            android:layout_height="70dp"
+            android:text="✏️  Modifier un produit"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#FF94C2"
+            android:elevation="8dp"
+            android:letterSpacing="0.03"
+            android:layout_marginBottom="24dp"/>
+
+        <!-- Bouton Supprimer -->
+        <Button
+            android:id="@+id/btnDeleteProduct"
+            android:layout_width="300dp"
+            android:layout_height="70dp"
+            android:text="🗑️  Supprimer un produit"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#FFB3D1"
+            android:elevation="8dp"
+            android:letterSpacing="0.03"
+            android:layout_marginBottom="24dp"/>
+
+        <!-- Bouton Voir tous -->
+        <Button
+            android:id="@+id/btnViewProducts"
+            android:layout_width="300dp"
+            android:layout_height="60dp"
+            android:text="👁️  Voir tous les produits"
+            android:textSize="16sp"
+            android:textColor="#FF69B4"
+            android:background="#FFFFFF"
+            android:elevation="4dp"
+            android:letterSpacing="0.03"
+            android:textStyle="bold"/>
+
+        <!-- Bouton retour -->
+        <Button
+            android:id="@+id/btnBack"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="← Retour"
+            android:textSize="14sp"
+            android:textColor="#FFFFFF"
+            android:background="?attr/selectableItemBackground"
+            android:layout_marginTop="32dp"
+            android:paddingHorizontal="24dp"
+            android:paddingVertical="12dp"
+            android:textStyle="bold"/>
+
+    </LinearLayout>
+
+</LinearLayout>

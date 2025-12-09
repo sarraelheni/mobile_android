@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="32dp"
+    android:background="#FFF0F5">
+
+    <!-- Icône Admin -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text=""
+        android:textSize="72sp"
+        android:paddingBottom="24dp"/>
+
+    <!-- Titre -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Admin Dashboard"
+        android:textSize="36sp"
+        android:textStyle="bold"
+        android:textColor="#FF69B4"
+        android:letterSpacing="0.05"
+        android:paddingBottom="16dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Panneau d'administration"
+        android:textSize="16sp"
+        android:textColor="#666666"
+        android:paddingBottom="48dp"/>
+
+    <!-- Conteneur des boutons -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="24dp"
+        android:background="#FFFFFF"
+        android:elevation="8dp">
+
+        <Button
+            android:id="@+id/btnManageCategories"
+            android:layout_width="280dp"
+            android:layout_height="70dp"
+            android:text="📂  Gérer les catégories"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#FF69B4"
+            android:elevation="6dp"
+            android:letterSpacing="0.03"
+            android:layout_marginBottom="20dp"/>
+
+        <Button
+            android:id="@+id/btnManageProducts"
+            android:layout_width="280dp"
+            android:layout_height="70dp"
+            android:text="🛍️  Gérer les produits"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#FF94C2"
+            android:elevation="6dp"
+            android:letterSpacing="0.03"
+            android:layout_marginBottom="20dp"/>
+
+        <Button
+            android:id="@+id/btnManageUsers"
+            android:layout_width="280dp"
+            android:layout_height="70dp"
+            android:text="👥  Gérer les utilisateurs"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#FFB3D1"
+            android:elevation="6dp"
+            android:letterSpacing="0.03"
+            android:layout_marginBottom="20dp"/>
+
+        <Button
+            android:id="@+id/btnViewOrders"
+            android:layout_width="280dp"
+            android:layout_height="70dp"
+            android:text="📦  Voir les commandes"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#FFC5D9"
+            android:elevation="6dp"
+            android:letterSpacing="0.03"/>
+
+    </LinearLayout>
+
+    <!-- Bouton déconnexion -->
+    <Button
+        android:id="@+id/btnLogout"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="🚪  Déconnexion"
+        android:textSize="14sp"
+        android:textColor="#FF69B4"
+        android:background="?attr/selectableItemBackground"
+        android:layout_marginTop="32dp"
+        android:paddingHorizontal="24dp"
+        android:paddingVertical="12dp"/>
+
+</LinearLayout>

@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="16dp"
+    android:background="@drawable/pink_gradient">
+
+    <TextView
+        android:id="@+id/titleText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Catégories"
+        android:textSize="36sp"
+        android:textStyle="bold"
+        android:paddingBottom="40dp"
+        android:textColor="#FFFFFF"
+        android:shadowColor="#FF94C2"
+        android:shadowDx="0"
+        android:shadowDy="3"
+        android:shadowRadius="10"
+        android:letterSpacing="0.08"
+        android:fontFamily="sans-serif-light"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center">
+
+        <Button
+            android:id="@+id/btnVetements"
+            android:layout_width="280dp"
+            android:layout_height="70dp"
+            android:text="👕  Vêtements"
+            android:textSize="20sp"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:layout_marginBottom="24dp"
+            android:backgroundTint="#FFB3D1"
+            android:elevation="8dp"
+            android:letterSpacing="0.05"/>
+
+        <Button
+            android:id="@+id/btnAccessoires"
+            android:layout_width="280dp"
+            android:layout_height="70dp"
+            android:text="👜  Accessoires"
+            android:textSize="20sp"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:layout_marginBottom="24dp"
+            android:backgroundTint="#FF94C2"
+            android:elevation="8dp"
+            android:letterSpacing="0.05"/>
+
+        <Button
+            android:id="@+id/btnMakeup"
+            android:layout_width="280dp"
+            android:layout_height="70dp"
+            android:text="💄  Makeup"
+            android:textSize="20sp"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:backgroundTint="#FF69B4"
+            android:elevation="8dp"
+            android:letterSpacing="0.05"/>
+
+    </LinearLayout>
+
+</LinearLayout>

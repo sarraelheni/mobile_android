@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="32dp"
+    android:background="#FFF0F5">
+
+    <!-- Logo/Image de la boutique -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="🌸"
+        android:textSize="80sp"
+        android:paddingBottom="24dp"/>
+
+    <!-- Nom de la boutique -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Shop App"
+        android:textSize="42sp"
+        android:textStyle="bold"
+        android:textColor="#FF69B4"
+        android:letterSpacing="0.1"
+        android:paddingBottom="8dp"/>
+
+    <!-- Message de bienvenue -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Bienvenue dans votre boutique"
+        android:textSize="18sp"
+        android:textColor="#666666"
+        android:gravity="center"
+        android:paddingBottom="16dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="✨ Découvrez nos collections ✨"
+        android:textSize="14sp"
+        android:textColor="#999999"
+        android:paddingBottom="48dp"/>
+
+    <!-- Bouton principal -->
+    <Button
+        android:id="@+id/btnViewCategories"
+        android:layout_width="300dp"
+        android:layout_height="70dp"
+        android:text="🛍️  Voir les catégories"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#FF69B4"
+        android:elevation="8dp"
+        android:letterSpacing="0.05"
+        android:layout_marginBottom="20dp"/>
+
+    <!-- Bouton secondaire (optionnel) -->
+    <Button
+        android:id="@+id/btnMyAccount"
+        android:layout_width="300dp"
+        android:layout_height="60dp"
+        android:text="👤  Mon compte"
+        android:textSize="18sp"
+        android:textColor="#FF69B4"
+        android:backgroundTint="#FFFFFF"
+        android:elevation="4dp"
+        android:letterSpacing="0.05"
+        android:layout_marginBottom="16dp"/>
+
+    <!-- Lien promotionnel ou info -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="💝 -20% sur votre première commande"
+        android:textSize="14sp"
+        android:textColor="#FF69B4"
+        android:textStyle="bold"
+        android:layout_marginTop="32dp"
+        android:padding="12dp"
+        android:background="#FFFFFF"
+        android:elevation="2dp"/>
+
+</LinearLayout>
